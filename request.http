@@ -1,0 +1,42 @@
+POST http://localhost:5057/api/user
+Content-Type: application/json
+
+{
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "john@example.com",
+    "department": "HR"
+}
+
+###
+POST http://localhost:5057/api/user
+Content-Type: application/json
+
+{
+    "firstName": "John",
+    "lastName": "Doe",
+    "age": 30,
+    "email": "john@example.com",
+    "department": "Accounts"
+}
+
+###
+GET http://localhost:5057/api/user
+
+###
+GET http://localhost:5057/api/user/1
+
+###
+PUT http://localhost:5057/api/user/1
+Content-Type: application/json
+
+{
+    "firstName": "Jane",
+    "lastName": "Doe",
+    "age": 28,
+    "email": "jane@example.com",
+    "department": "Accounts"
+}
+
+###
+DELETE http://localhost:5057/api/user/1
